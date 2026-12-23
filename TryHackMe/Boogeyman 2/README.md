@@ -263,10 +263,11 @@ Knowing the URL from the `olevba` output, I ran `strings` against the memory dum
 
 I used the `PsTree` plugin  and grepped for the PID 4260, this gave me the answer to this and the next question.
 
+```
   griptape@thm:~/.../Artefacts$ vol -f WKSTN-2961.raw windows.pstree | grep 4260
   ***** 4260  1124  wscript.exe 0xe58f864ca0c0  6 - 3 False 2023-08-21 14:12:47.000000 UTC  N/A \Device\HarddiskVolume2\Windows\System32\wscript.exe  wscript.exe C:\ProgramData\update.js  C:\Windows\SYSTEM32\wscript.exe
   ****** 6216 4260  updater.exe 0xe58f87ac0080  18  - 3 False 2023-08-21 14:12:48.000000 UTC  N/A \Device\HarddiskVolume2\Windows\Tasks\updater.exe "C:\Windows\Tasks\updater.exe"  C:\Windows\Tasks\updater.exe
-
+```
 
 
 12. What is the full file path of the malicious process used to establish the C2 connection?
